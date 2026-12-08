@@ -2,7 +2,7 @@
 
 A deep-learning project that classifies face images as **real** or **fake (deepfake)**. It fine-tunes an ImageNet-pretrained **Xception** network on a balanced sample of the Kaggle DeepFake Faces dataset, compares it with a from-scratch CNN and a frozen-base baseline on the same held-out test set, and serves the result through an interactive Gradio web app on Hugging Face Spaces.
 
-**Live demo:** https://huggingface.co/spaces/YOUR-USERNAME/YOUR-SPACE-NAME  <!-- TODO: replace with your real Space link -->
+**Live demo:** https://huggingface.co/spaces/pss1234/Deepfake_Image_Detection
 
 ## Table of Contents
 
